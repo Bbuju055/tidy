@@ -2,7 +2,7 @@
 # Built with `az acr build` (no local Docker needed) or plain `docker build`.
 
 # Pinned to the Bun version CI uses; Dependabot proposes updates.
-FROM oven/bun:1.3.14 AS build
+FROM oven/bun:1.4.5 AS build
 WORKDIR /app
 
 # Install workspace dependencies with a warm cache layer.
@@ -16,7 +16,7 @@ RUN bun install --frozen-lockfile
 COPY . .
 RUN bun run --cwd apps/web build
 
-FROM oven/bun:1.3.14 AS runtime
+FROM oven/bun:1.4.5 AS runtime
 WORKDIR /app
 ENV NODE_ENV=production
 # Ledger lives on a mounted volume in real deployments (see docs/AZURE-DEPLOYMENT.md).
