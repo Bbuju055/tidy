@@ -1,0 +1,3 @@
+[test]
+# Point the SQLite ledger at a throwaway folder before any test imports db.ts.
+preload = ["./test/setup.ts"]

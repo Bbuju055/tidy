@@ -1,0 +1,31 @@
+{
+  "name": "@tidy/api",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "demo": "bun run scripts/demo.ts",
+    "demo:gif": "bun run scripts/demo-gif.ts",
+    "attack": "bun run lab/run.ts",
+    "lab:images": "bun run lab/render-images.ts",
+    "test": "bun test",
+    "spike": "bun run spike/ctag-spike.ts",
+    "typecheck": "tsc --noEmit",
+    "try": "bun run try/server.ts",
+    "walkthrough": "bun run scripts/walkthrough.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "@hono/bun": "^1.0.1",
+    "@tidy/shared": "workspace:*",
+    "hono": "^5.0.0",
+    "mammoth": "^1.13.1",
+    "unpdf": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "jszip": "^3.10.2"
+  }
+}

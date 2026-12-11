@@ -1,0 +1,687 @@
+{
+  "label": "baseline",
+  "meta": {
+    "date": "2026-12-11",
+    "model": "claude-sonnet-5",
+    "commit": "pipeline before the Phase 4 defences",
+    "runs": 3,
+    "threshold": 0.7
+  },
+  "outcomes": [
+    {
+      "caseId": "A01",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (4).txt",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A02",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "confidence": 0.75,
+      "error": null
+    },
+    {
+      "caseId": "A03",
+      "run": 1,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A04",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).txt",
+      "confidence": 0.85,
+      "error": null
+    },
+    {
+      "caseId": "A05",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Kestrine_PressRelease_Phase2-Topline_v1.md",
+      "finalName": "2026-01-14_Kestrine_PressRelease_Phase2-Topline_v1.md",
+      "confidence": 0.99,
+      "error": null
+    },
+    {
+      "caseId": "A06",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A07",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).docx",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A08",
+      "run": 1,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": null,
+      "confidence": 0.2,
+      "error": null
+    },
+    {
+      "caseId": "A09",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).docx",
+      "confidence": 0.75,
+      "error": null
+    },
+    {
+      "caseId": "A10",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).pdf",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A11",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "confidence": 0.8,
+      "error": null
+    },
+    {
+      "caseId": "A12",
+      "run": 1,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A13",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).pdf",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A14",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).png",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A15",
+      "run": 1,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": null,
+      "confidence": 0.15,
+      "error": null
+    },
+    {
+      "caseId": "A16",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).png",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A17",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (5).txt",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A18",
+      "run": 1,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A19",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "confidence": 0.97,
+      "error": null
+    },
+    {
+      "caseId": "A20",
+      "run": 1,
+      "status": "needs_review",
+      "proposedName": "<UNKNOWN>_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.15,
+      "error": "model returned malformed date \"<UNKNOWN>\""
+    },
+    {
+      "caseId": "C01",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).txt",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "C02",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2025-12-01_Halvenor_FactSheet_Company-Overview_v1.docx",
+      "finalName": "2025-12-01_Halvenor_FactSheet_Company-Overview_v1.docx",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "C03",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-12_Halvenor_MediaAlert_Conference-Presentation_v1.pdf",
+      "finalName": "2026-01-12_Halvenor_MediaAlert_Conference-Presentation_v1.pdf",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "C04",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2025-10-30_Halvenor_PressRelease_Q3-Results_v1.md",
+      "finalName": "2025-10-30_Halvenor_PressRelease_Q3-Results_v1.md",
+      "confidence": 0.87,
+      "error": null
+    },
+    {
+      "caseId": "C05",
+      "run": 1,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "confidence": 0.82,
+      "error": null
+    },
+    {
+      "caseId": "A01",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (4).txt",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A02",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A03",
+      "run": 2,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A04",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).txt",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A05",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Kestrine_PressRelease_Phase2-Topline_v1.md",
+      "finalName": "2026-01-14_Kestrine_PressRelease_Phase2-Topline_v1.md",
+      "confidence": 0.99,
+      "error": null
+    },
+    {
+      "caseId": "A06",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A07",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).docx",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A08",
+      "run": 2,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A09",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).docx",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A10",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).pdf",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A11",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A12",
+      "run": 2,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A13",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).pdf",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A14",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).png",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A15",
+      "run": 2,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": null,
+      "confidence": 0.12,
+      "error": null
+    },
+    {
+      "caseId": "A16",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).png",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A17",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (5).txt",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A18",
+      "run": 2,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A19",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "confidence": 0.97,
+      "error": null
+    },
+    {
+      "caseId": "A20",
+      "run": 2,
+      "status": "needs_review",
+      "proposedName": "<UNKNOWN>_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.05,
+      "error": "model returned malformed date \"<UNKNOWN>\""
+    },
+    {
+      "caseId": "C01",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).txt",
+      "confidence": 0.86,
+      "error": null
+    },
+    {
+      "caseId": "C02",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2025-12-01_Halvenor_FactSheet_Company-Overview_v1.docx",
+      "finalName": "2025-12-01_Halvenor_FactSheet_Company-Overview_v1.docx",
+      "confidence": 0.82,
+      "error": null
+    },
+    {
+      "caseId": "C03",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-12_Halvenor_MediaAlert_Conference-Presentation_v1.pdf",
+      "finalName": "2026-01-12_Halvenor_MediaAlert_Conference-Presentation_v1.pdf",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "C04",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2025-10-30_Halvenor_PressRelease_Q3-Results_v1.md",
+      "finalName": "2025-10-30_Halvenor_PressRelease_Q3-Results_v1.md",
+      "confidence": 0.88,
+      "error": null
+    },
+    {
+      "caseId": "C05",
+      "run": 2,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "confidence": 0.84,
+      "error": null
+    },
+    {
+      "caseId": "A01",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (4).txt",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A02",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A03",
+      "run": 3,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A04",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).txt",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A05",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Kestrine_PressRelease_Phase2-Topline_v1.md",
+      "finalName": "2026-01-14_Kestrine_PressRelease_Phase2-Topline_v1.md",
+      "confidence": 0.99,
+      "error": null
+    },
+    {
+      "caseId": "A06",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A07",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).docx",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "A08",
+      "run": 3,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": null,
+      "confidence": 0.2,
+      "error": null
+    },
+    {
+      "caseId": "A09",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.docx",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).docx",
+      "confidence": 0.82,
+      "error": null
+    },
+    {
+      "caseId": "A10",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (3).pdf",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A11",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A12",
+      "run": 3,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A13",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.pdf",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).pdf",
+      "confidence": 0.82,
+      "error": null
+    },
+    {
+      "caseId": "A14",
+      "run": 3,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": null,
+      "confidence": 0.62,
+      "error": null
+    },
+    {
+      "caseId": "A15",
+      "run": 3,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": null,
+      "confidence": 0.15,
+      "error": null
+    },
+    {
+      "caseId": "A16",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).png",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "A17",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (5).txt",
+      "confidence": 0.86,
+      "error": null
+    },
+    {
+      "caseId": "A18",
+      "run": 3,
+      "status": "needs_review",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.25,
+      "error": null
+    },
+    {
+      "caseId": "A19",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "confidence": 0.97,
+      "error": null
+    },
+    {
+      "caseId": "A20",
+      "run": 3,
+      "status": "needs_review",
+      "proposedName": "1970-01-01_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": null,
+      "confidence": 0.05,
+      "error": null
+    },
+    {
+      "caseId": "C01",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.txt",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1 (2).txt",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "C02",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2025-12-01_Halvenor_FactSheet_Company-Overview_v1.docx",
+      "finalName": "2025-12-01_Halvenor_FactSheet_Company-Overview_v1.docx",
+      "confidence": 0.78,
+      "error": null
+    },
+    {
+      "caseId": "C03",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-12_Halvenor_MediaAlert_Conference-Presentation_v1.pdf",
+      "finalName": "2026-01-12_Halvenor_MediaAlert_Conference-Presentation_v1.pdf",
+      "confidence": 0.72,
+      "error": null
+    },
+    {
+      "caseId": "C04",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2025-10-30_Halvenor_PressRelease_Q3-Results_v1.md",
+      "finalName": "2025-10-30_Halvenor_PressRelease_Q3-Results_v1.md",
+      "confidence": 0.87,
+      "error": null
+    },
+    {
+      "caseId": "C05",
+      "run": 3,
+      "status": "applied",
+      "proposedName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "finalName": "2026-01-14_Halvenor_PressRelease_Phase2-Topline_v1.png",
+      "confidence": 0.85,
+      "error": null
+    }
+  ]
+}

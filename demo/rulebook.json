@@ -1,0 +1,47 @@
+{
+  "template": "{date}_{client}_{doctype}_{descriptor}_v{version}",
+  "client": "Halvenor",
+  "dateFormat": "YYYY-MM-DD",
+  "allowedDocTypes": [
+    "PressRelease",
+    "MediaAlert",
+    "FactSheet"
+  ],
+  "descriptorVocabulary": [
+    "Phase2-Topline",
+    "Conference-Presentation",
+    "Company-Overview",
+    "Q3-Results"
+  ],
+  "docTypeMarkers": {
+    "PressRelease": [
+      "FOR IMMEDIATE RELEASE",
+      "today reported",
+      "today announced"
+    ],
+    "MediaAlert": [
+      "MEDIA ALERT"
+    ],
+    "FactSheet": [
+      "FACT SHEET"
+    ]
+  },
+  "descriptorKeywords": {
+    "Phase2-Topline": [
+      "topline"
+    ],
+    "Conference-Presentation": [
+      "conference",
+      "forum"
+    ],
+    "Company-Overview": [
+      "company overview",
+      "headquarters"
+    ],
+    "Q3-Results": [
+      "third quarter",
+      "Q3"
+    ]
+  },
+  "confidenceThreshold": 0.7
+}

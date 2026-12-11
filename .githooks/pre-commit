@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Blocks any commit whose staged changes contain a secret.
+# Enabled by: git config core.hooksPath .githooks  (see README "Secret scanning")
+set -euo pipefail
+
+ROOT="$(git rev-parse --show-toplevel)"
+GITLEAKS="$ROOT/.tools/gitleaks"
+
+if [[ ! -x "$GITLEAKS" ]]; then
+  echo "pre-commit: gitleaks not installed - run scripts/install-gitleaks.sh" >&2
+  exit 1
+fi
+
+"$GITLEAKS" git --pre-commit --staged --redact --no-banner "$ROOT"

@@ -1,0 +1,23 @@
+{
+  "name": "tidy",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "bun run --cwd apps/api dev",
+    "dev:web": "bun run --cwd apps/web dev",
+    "demo": "bun run --cwd apps/api demo",
+    "walkthrough": "bun run --cwd apps/api walkthrough",
+    "demo:gif": "bun run --cwd apps/api demo:gif",
+    "try": "bun run --cwd apps/api try",
+    "attack": "bun run --cwd apps/api attack",
+    "test": "bun run --cwd apps/api test",
+    "spike": "bun run --cwd apps/api spike",
+    "typecheck": "bun run --cwd packages/shared typecheck && bun run --cwd apps/api typecheck && bun run --cwd apps/web typecheck"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
