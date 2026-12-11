@@ -168,4 +168,4 @@ az containerapp update -n $APP -g $RG --image $ACR.azurecr.io/tidy:latest
 
 - **One replica, by design** (SQLite). Scaling out requires the database migration first.
 - **Ledger loss is annoying, not fatal**: files already renamed are recognized by the own-app-edit filter even with an empty ledger, so the loop stays closed; you lose history, not safety.
-- **Region**: pick the region where your data should live; document contents transit Anthropic (and Mistral if enabled) regardless, which is a data-processing conversation to have before go-live, per the security posture item in the [roadmap](./ROADMAP.md).
+- **Region**: pick the region where your data should live; document contents transit Anthropic (and Mistral if enabled) regardless, which is a data-processing conversation to have before go-live, per the security posture item in the [roadmap](../ROADMAP.md).
