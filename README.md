@@ -2,6 +2,8 @@
 
 Tidy renames the documents in a shared library from what is inside them. A file dropped into a watched SharePoint library (or a local folder) is read by Claude, renamed to the library's naming convention, and tagged with its date, client and type. The original name is kept, and every rename can be undone.
 
+**Try it live:** https://tidy-production-a27fe2cd.up.railway.app. Pick a sample file, including ones with instructions hidden in them, and watch Tidy rename it or hold it for review, with Claude or with a stand-in model that obeys everything. Nothing to install; live Claude runs are limited per visitor and per day.
+
 **Who it is for:** teams that share a document library with a naming convention nobody quite follows, such as a communications team filing press releases, fact sheets and media alerts for clients.
 
 ```
@@ -28,7 +30,7 @@ One scripted run through the whole loop, on a real folder, with the model **simu
    ... markers for more than one doc type: PressRelease, MediaAlert
 ```
 
-There is also a page where you pick a sample file and watch it renamed or held, with Claude or with the obedient stand-in: `bun run try`, or the one-line install below. The admin UI (review queue, activity, undo) is recorded in [docs/demo.gif](docs/demo.gif).
+There is also a page where you pick a sample file and watch it renamed or held, with Claude or with the obedient stand-in: [live here](https://tidy-production-a27fe2cd.up.railway.app), or locally with `bun run try` or the one-line install below. The admin UI (review queue, activity, undo) is recorded in [docs/demo.gif](docs/demo.gif).
 
 ## How it works
 
