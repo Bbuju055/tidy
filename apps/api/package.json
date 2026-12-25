@@ -17,15 +17,15 @@
     "walkthrough": "bun run scripts/walkthrough.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.18.0",
-    "@hono/bun": "^1.0.1",
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@hono/bun": "^1.0.2",
     "@tidy/shared": "workspace:*",
-    "hono": "^5.0.0",
+    "hono": "^5.0.4",
     "mammoth": "^1.13.1",
-    "unpdf": "^3.0.0"
+    "unpdf": "^3.1.0"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.5",
+    "@types/bun": "^1.5.0",
     "jszip": "^3.10.2"
   }
 }
